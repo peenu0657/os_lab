@@ -7,7 +7,7 @@ To write and execute Python programs using the process system calls fork(), exec
 
 ![Screenshot 1](screenshots/shot1.png)
 
-![Screenshot 0](screenshots/shot0.png)
+![Screenshot 2](screenshots/shot2.png)
 
 ## Result
 Python programs were written to demonstrate process creation, execution and synchronization using fork(), exec() and wait(), and to copy a file using the open(), read(), write() and close() system calls with error handling.
